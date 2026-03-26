@@ -1,0 +1,41 @@
+artifact_path: file:///D:/6th Sem/ml-project/car-price-prediction-mlflow/mlruns/1/models/m-4a90aa70fd52489194137b86ef00e255/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.10.1
+model_id: m-4a90aa70fd52489194137b86ef00e255
+model_size_bytes: 51265561
+model_uuid: m-4a90aa70fd52489194137b86ef00e255
+prompts: null
+run_id: 69747b4708f7423980d184f9018036fe
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "string", "name": "name", "required": true}, {"type": "long",
+    "name": "year", "required": true}, {"type": "long", "name": "km_driven", "required":
+    true}, {"type": "string", "name": "fuel", "required": true}, {"type": "string",
+    "name": "seller_type", "required": true}, {"type": "string", "name": "transmission",
+    "required": true}, {"type": "string", "name": "owner", "required": true}, {"type":
+    "double", "name": "mileage(km/ltr/kg)", "required": true}, {"type": "double",
+    "name": "engine", "required": true}, {"type": "double", "name": "max_power", "required":
+    true}, {"type": "double", "name": "seats", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-03-24 02:07:58.332588'
